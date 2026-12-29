@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة sqlite_utils للغة APL
 
 أدوات SQLite السريعة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sqlite_utils`.
